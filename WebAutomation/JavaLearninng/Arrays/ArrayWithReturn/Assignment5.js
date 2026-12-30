@@ -11,13 +11,10 @@ function numOfChars(str1){
         }else if (ascii>=97 && ascii<=122){
             LowCount++
         }
+        
     }  
+    return "Uppercase Count :"+UppCount+" and Lower Case Count :"+LowCount
 }
 let str = "Bangalore Is a Garden City"
-if(numOfChars(str)){
-    console.log("Number Upper case letters are: "+ UppCount)
-
-}
-else{
-console.log("Number Lower case letters are: "+ LowCount)
-}
+let v1=numOfChars(str)
+console.log(v1)

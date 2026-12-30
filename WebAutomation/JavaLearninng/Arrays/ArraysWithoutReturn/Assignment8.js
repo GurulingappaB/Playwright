@@ -4,5 +4,6 @@ function readFirstHalf(){
     for(let i=0;i<(arr.length)/2;i++){
         console.log(arr[i])
     }
+
 }
 readFirstHalf()

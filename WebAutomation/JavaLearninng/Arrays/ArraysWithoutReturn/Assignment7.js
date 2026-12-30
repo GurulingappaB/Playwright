@@ -12,6 +12,6 @@ function countConsonants() {
         count++
     }
   }
-  return count;
+  console.log(count);
 }
-console.log(countConsonants());
+countConsonants();
